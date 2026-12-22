@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="xm" x1="12" y1="14" x2="46" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB000"/>
+      <stop offset="55%" stop-color="#FF7A00"/>
+      <stop offset="100%" stop-color="#FF5B00"/>
+    </linearGradient>
+    <linearGradient id="xb" x1="12" y1="50" x2="46" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5B00"/>
+      <stop offset="100%" stop-color="#FFB200"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#041428"/>
+  <line x1="15" y1="45" x2="39" y2="23" stroke="url(#xb)" stroke-width="10" stroke-linecap="round"/>
+  <line x1="17" y1="22" x2="40" y2="44" stroke="url(#xm)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M40 16 C40 12 38 9 40 7 C42 6 44 8 43.5 11 C43 13.5 42 15.5 41.5 17 Z" fill="#FFA200"/>
+  <path d="M46 19 C48.5 15.5 50 12 52.5 11.5 C54.5 11.5 56 14 53.5 16.5 C51.5 18.5 49 20 47.5 21 Z" fill="#FF8C00"/>
+  <path d="M49.5 24 C53 22 56 21 58 22.5 C59.5 24 58.5 26.5 55.5 27 C53 27.3 50.8 26.8 49.5 26 Z" fill="#FF7300"/>
+  <path d="M18 52 C28 54 39 52 48 45 C49 44.5 49.5 46 48.5 47 C40 55 28 58 18 56 C16 55.5 16 51.8 18 52 Z" fill="url(#xm)"/>
+</svg>

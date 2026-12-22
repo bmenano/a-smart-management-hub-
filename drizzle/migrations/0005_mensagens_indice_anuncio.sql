@@ -1,0 +1,1 @@
+CREATE INDEX IF NOT EXISTS mensagens_anuncio_id_idx ON public.mensagens (anuncio_id);

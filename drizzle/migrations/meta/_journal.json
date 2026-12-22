@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797742683078,
+      "tag": "0000_contas_e_dados_da_loja",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797811611457,
+      "tag": "0001_storage_policies_e_avatar",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797900000000,
+      "tag": "0002_mensagens",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1797986400000,
+      "tag": "0003_anuncios_sete_fotos",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1798072800000,
+      "tag": "0004_anuncios_usuario_policies",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1798072800001,
+      "tag": "0005_mensagens_indice_anuncio",
+      "breakpoints": true
+    }
+  ]
+}
